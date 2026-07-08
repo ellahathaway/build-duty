@@ -1,5 +1,8 @@
 # BuildDuty
 
+> **⚠️ This repository is archived and read-only.** It is no longer actively
+> maintained. You can still fork it, and it may be unarchived in the future.
+
 A .NET toolkit for build-duty workflows — collects signals from Azure DevOps
 and GitHub, and provides Copilot skills and an MCP server for AI-powered triage.
 
